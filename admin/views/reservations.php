@@ -51,8 +51,8 @@ error_reporting(1);
 						    <?php foreach($reservations as $ad){ ?>
 						    <tr>
 						    <td><?php echo substr($ad->reservation_date,0,16); ?></td>
-						    <td> <?php echo $ad->first_name." ".$ad->last_name; ?></td>
-						    <td> <?php echo $ad->phone; ?></td>
+						    <td> <?php echo htmlentities($ad->first_name." ".$ad->last_name); ?></td>
+						    <td> <?php echo htmlentities($ad->phone); ?></td>
 						    <td> <?php echo $ad->people_number; ?></td>
 						    <td>
 						    <?php if($ad->status==0){ ?>
